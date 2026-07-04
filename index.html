@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — AgileBudget: Bills &amp; Family</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6fb;
+    --card: #ffffff;
+    --ink: #14171f;
+    --muted: #5b6472;
+    --accent: #2f6bff;
+    --border: #e4e8f1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1017;
+      --card: #161a24;
+      --ink: #eef1f7;
+      --muted: #9aa4b6;
+      --accent: #6a9bff;
+      --border: #262c3a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 8px;
+  }
+  .logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2f6bff, #7c4dff);
+    flex-shrink: 0;
+  }
+  h1 { font-size: 1.5rem; margin: 0; }
+  .updated {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 4px 0 32px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 32px;
+  }
+  h2 {
+    font-size: 1.05rem;
+    margin: 28px 0 10px;
+  }
+  h2:first-child { margin-top: 0; }
+  p, li { color: var(--ink); }
+  ul { padding-left: 20px; margin: 8px 0; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"></div>
+      <h1>Privacy Policy</h1>
+    </header>
+    <p class="updated">AgileBudget: Bills &amp; Family &middot; Last updated: July 4, 2026</p>
+
+    <div class="card">
+      <p>This policy describes what AgileBudget: Bills &amp; Family ("the App") collects, why, and how it's protected.</p>
+
+      <h2>Who runs this app</h2>
+      <p>Md Imdadul Haque, contactable at <a href="mailto:imdadul.hrm@gmail.com">imdadul.hrm@gmail.com</a>.</p>
+
+      <h2>What we collect</h2>
+      <ul>
+        <li><strong>Account information</strong>: name and email address, collected when you sign up.</li>
+        <li><strong>Household data</strong>: bill names, vendors, amounts, due dates, and categories you enter, plus activity you generate (marking bills paid, reactions, comments) so the app can show your household's shared board.</li>
+        <li><strong>Premium subscription data</strong>: if you purchase AgileBudget Premium, Google Play Billing handles your payment details directly &mdash; the App never sees your card or payment information. We store only the product ID and purchase token Google Play provides, so the app can confirm your entitlement and unlock Premium features.</li>
+        <li>We do not collect location, contacts, camera, microphone, or advertising identifiers, and the App requests no device permissions beyond internet access.</li>
+      </ul>
+
+      <h2>How we use it</h2>
+      <p>Solely to run the app's core functionality: authenticating you, syncing your household's bills and activity in real time across devices, showing you the budget summaries and insights you ask for inside the app, and confirming Premium entitlement after a purchase. We do not sell data, run ads, or share data with third parties for marketing.</p>
+
+      <h2>Where it's stored</h2>
+      <p>Data is stored in a Supabase-hosted PostgreSQL database and protected by Row-Level Security &mdash; technical rules enforced at the database level that ensure only members of your household can read or write your household's data, even though the same database serves all users. All traffic between the app and the database is encrypted (HTTPS/TLS).</p>
+
+      <h2>Data retention and deletion</h2>
+      <p>Your data is retained as long as your account exists. To request deletion of your account and all associated data, contact <a href="mailto:imdadul.hrm@gmail.com">imdadul.hrm@gmail.com</a>.</p>
+
+      <h2>Children's privacy</h2>
+      <p>AgileBudget is intended for household/family budget management by adults and is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, the "Last updated" date above will change accordingly. Continued use of the App after changes means you accept the updated policy.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy or your data: <a href="mailto:imdadul.hrm@gmail.com">imdadul.hrm@gmail.com</a>.</p>
+    </div>
+
+    <footer>AgileBudget: Bills &amp; Family</footer>
+  </div>
+</body>
+</html>
